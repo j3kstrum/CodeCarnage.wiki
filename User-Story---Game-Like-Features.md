@@ -1,0 +1,3 @@
+An additional add-on feature involves the “gamification” of the application. By doing this, the game will become more entertaining by adding power-ups, taunts, and possibly more. For example, the following user story, beginning after a user inputs his or her script, explains how the program would become “gamified:”
+
+The two bots begin to move and battle. While my bot is fleeing, it runs into a small orb on the ground. This orb disappears and I receive a boost to my health. After exchanging a few more blows, the script that I created prior to the duel causes my robot to laugh, since my opponent has less than 50% of his original health remaining. The battle and ending screens continue as in the MVP.
