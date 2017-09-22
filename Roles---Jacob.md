@@ -1,0 +1,1 @@
+Jacob will be responsible for the Game Engine. He will also help Nick with linking the Game Engine and the GUI's components as needed.
