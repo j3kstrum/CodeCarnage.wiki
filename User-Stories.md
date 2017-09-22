@@ -14,3 +14,7 @@ The final possible add-on feature is environment manipulation. If it were to be 
 
 As the battle begins, I notice a green fountain in the map that was not there before. As I become injured, panic, and flee, my character approaches the green fountain. I click on the fountain once my character is within range and I instantly regenerate health. Unfortunately, my opponent was also close to the fountain and he is healed as well. The fountain is no longer green, indicating that clicking on it will no longer do anything. However, a flaming barrel near my opponent looks intriguing. When I click it, it explodes, dealing damage to my opponent and leaving a black crater in its place. This gives me the advantage that my bot needs in order to win the duel and exit to the victory page.
 
+## Game-Like Features
+An additional add-on feature involves the “gamification” of the application. By doing this, the game will become more entertaining by adding power-ups, taunts, and possibly more. For example, the following user story, beginning after a user inputs his or her script, explains how the program would become “gamified:” 
+
+The two bots begin to move and battle. While my bot is fleeing, it runs into a small orb on the ground. This orb disappears and I receive a boost to my health. After exchanging a few more blows, the script that I created prior to the duel causes my robot to laugh, since my opponent has less than 50% of his original health remaining. The battle and ending screens continue as in the MVP.
