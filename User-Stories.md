@@ -1,3 +1,9 @@
-The following user story effectively explains how the MVP would be viewed from the user’s perspective:
+## The following user story effectively explains how the MVP would be viewed from the user’s perspective:
 
 Double-clicking the "Play Game" file produces a GUI window. This allows me to click “Start Game,” which loads up a screen that asks for a script to be input. The potential drag-and-drop inputs at this point are “aggressive” or “defensive.” I drag and drop the aggressive choice into the scripting box and press the “Play” button. The screen switches again to a top-down arena where two objects are shown. They head towards each other and begin to attack. Health bars decrease on both sides, reflecting my aggressive play style and the play style chosen by the AI. Once one of the health bars reaches zero and is empty, the screen is replaced by a screen that says “You won” or “You lost” based on whether or not my health bar was the health bar that reached zero first. I can then press the “Continue” button that brings me back to the title screen. I can repeat this process until I choose to exit the game.
+
+
+
+## The following user story defines how the multiplayer mode is intended to work:
+
+I load the game as is done in the MVP and arrive at the title screen. In clicking “host multiplayer,” I am presented with a string that I can send to another player. This player clicks “join multiplayer” and inputs my string. Once the other player clicks “begin,” the two of us are given the opportunity to input our custom script. By dragging and dropping customizable code blocks, we create our scripts and press “ready.” The game then begins on each of our screens, not necessarily in sync, and the battle begins. The outcome is displayed on each of our screens as it is in the MVP and we each then click “OK” to return to the main menu.
