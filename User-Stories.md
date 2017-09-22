@@ -6,13 +6,15 @@ Double-clicking the "Play Game" file produces a GUI window. This allows me to cl
 
 
 
-## The following user story defines how the multiplayer mode is intended to work:
+## Multiplayer Mode
+
+The following user story defines how the multiplayer mode is intended to work:
 
 I load the game as is done in the MVP and arrive at the title screen. In clicking “host multiplayer,” I am presented with a string that I can send to another player. This player clicks “join multiplayer” and inputs my string. Once the other player clicks “begin,” the two of us are given the opportunity to input our custom script. By dragging and dropping customizable code blocks, we create our scripts and press “ready.” The game then begins on each of our screens, not necessarily in sync, and the battle begins. The outcome is displayed on each of our screens as it is in the MVP and we each then click “OK” to return to the main menu.
 
 
 ## Environment Manipulation
-The final possible add-on feature is environment manipulation. If it were to be incorporated, environment manipulation would allow the player to click on the map and cause the environment to be impacted, benefitting the player. The following user story explains how these manipulations could benefit the player.
+Another possible add-on feature is environment manipulation. If it were to be incorporated, environment manipulation would allow the player to click on the map and cause the environment to be impacted, benefitting the player. The following user story explains how these manipulations could benefit the player.
 
 As the battle begins, I notice a green fountain in the map that was not there before. As I become injured, panic, and flee, my character approaches the green fountain. I click on the fountain once my character is within range and I instantly regenerate health. Unfortunately, my opponent was also close to the fountain and he is healed as well. The fountain is no longer green, indicating that clicking on it will no longer do anything. However, a flaming barrel near my opponent looks intriguing. When I click it, it explodes, dealing damage to my opponent and leaving a black crater in its place. This gives me the advantage that my bot needs in order to win the duel and exit to the victory page.
 
