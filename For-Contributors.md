@@ -34,7 +34,7 @@ CodeCarnage is built entirely in Java. The graphics libraries use the Tiled fram
 
 The flowchart [on the CodeCarnage website](https://www.cse.buffalo.edu/~jacobeks/codecarnage/me/codecarnage.png) gives a good idea of how CodeCarnage is structured. It serves as a wonderful reference material while working with the code base.
 
-![CodeCarnage Source Code Flowchart]((https://www.cse.buffalo.edu/~jacobeks/codecarnage/me/codecarnage.png)
+![CodeCarnage Source Code Flowchart](https://www.cse.buffalo.edu/~jacobeks/codecarnage/me/codecarnage.png)
 
 ### The Website
 
