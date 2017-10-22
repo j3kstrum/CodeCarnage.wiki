@@ -4,23 +4,30 @@ And thank you for contributing to CodeCarnage! This page is designed to help you
 
 # Contribution Guidelines
 
-(To fill out at a later date)
+Contributors are always welcome, and without their help, CodeCarnage would not be where it is today. While some general guidelines are laid out here, contributors are encouraged to help in any way they would like so long as their issues are properly tagged and they assign the correct reviewer (see below).
 
 ## Pull Requests
 
-(To fill out at a later date)
+Since contributors do not have the rights to modify the repository directly, please fork our repository and make your changes on your forked copy. For more information on forking, please see [the GitHub documentation on forking a repository](https://help.github.com/articles/fork-a-repo/).
+
+Once you are satisfied with your edits and believe that you have successfully addressed the issue in question, please submit a pull request from your forked repository's branch into our main develop branch. In your pull request, it is *very important* that you state which issue you are addressing by referencing that you are closing it. For example, please see [the main contributor pull requests](https://github.com/j3kstrum/CodeCarnage/pulls?q=is%3Apr+is%3Aclosed) and note that each one states, somewhere, that the pull request is "closing #x", where x is the number of the issue being closed.
 
 ## Branches
 
-(To fill out at a later date)
+In general, there are no rules pertaining to branching in our repository. However, that being said, no pull requests into master will be accepted. Additionally, pull requests are only 100% guaranteed to be incorporated in the main development cycle if they are made into the develop branch.
 
 ## Tags
 
-(To fill out at a later date)
+We do not recommend placing tags in the repository unless extremely necessary. Tags in the repository will be reviewed with extreme discretion and only necessary tags will be incorporated into the main fork.
 
 ## Code Review
 
-(To fill out at a later date)
+The four main project developers are each assigned to a specific role and know that area of the code well. As a result, please assign reviewers to your code based on the list below if your code significantly altered that reviewer's share of the code base.
+
+* Jacob Ekstrum (j3kstrum) - The Game Engine (and most areas that interface directly with the Tiled library).
+* Nick Martin (nmartin5) - The GUI (and anything else graphical or that handles events)
+* Sean Brais (seanbrais) - The Game Model, including abstract entities, players, and game logic.
+* David Olsen (islanddove) - The Scripting Component, where the building blocks from the user's GUI script are applied to the game's variables.
 
 # How It Works
 
@@ -50,23 +57,23 @@ Now that we're more familiar with the overall structure of CodeCarnage, let's di
 
 ### The Test Package
 
-(To fill at a later date)
+This package contains all of the unit testing code for the project, organized in the same structure as the main package.
 
 ### The Main Library Package
 
-(To fill at a later date)
+This sub-package of main contains all local, non-gradle dependencies for CodeCarnage. In particular, this contains our custom version of the [Tiled library](www.mapeditor.org). Manipulating the Tiled source code should be unnecessary for contributors, and we therefore do not address the tiled package in CodeCarnage.
 
 ### The Main Resources Package
 
-(To fill at a later date)
+This sub-package of main contains all of the local resources used for CodeCarnage. In the past, this folder used to contain separate resource folders for each operating system. Since the resource cloud update, this is no longer the case, and the resources package has shrunk significantly.
 
 ### The Main Java Package
 
-(To fill at a later date)
+The sub-package of main contains the vast majority of the source code of CodeCarnage.
 
 #### The Common Package
 
-(To fill at a later date)
+The common package contains all code that is significantly utilized by more than one other package. It contains the exceptions used in the program, logger functions, and game constants.
 
 #### The Utilites Package
 
@@ -83,13 +90,19 @@ GameMap.java holds a representation of the Map that is rendered on screen.  Curr
 Lastly, we have Game.java.  As the name implies, this contains the meat of the game logic and commands that are used.
 When creating a new Game, you must pass in a reference to a GameMap, which will contain the initial game state and corresponding assets rendered and loaded from the Tiled library.  The game class acts as a API for the scripting module, containing method calls for each command, as well as holding data utilized in the scripts. The game class also acts as a API for the Engine, where the engine will execute game.nextTurn() to obtain a new update for the map and progress through the game.
 
+For more information on the utilities package, please contact Sean Brais (seanbrais) by [creating a GitHub question](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=seanbrais).
+
 #### The GUI Package
 
 (To fill at a later date)
 
+For more information on the GUI package, please contact Nick Martin (nmartin5) by [creating a GitHub question](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=nmartin5).
+
 #### The Engine Package
 
 (To fill at a later date)
+
+For more information on the Engine package, please contact Jacob Ekstrum (j3kstrum) by [creating a GitHub question](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=j3kstrum).
 
 #### The Interpreter Package
 
@@ -102,13 +115,19 @@ Check.java uses a passed-in PlayerID to determine if a condition is true, while 
 The GameGUI.java class in the GUI package creates a List of ScriptCommand.java, each with its own list of Check.java. The list of ScriptCommand.java is accessed by the game engine in engine/core/Engine.java. There, in the method 
 tick(), the engine iterates over the list of ScriptCommand.java for each player, passing in the PlayerID to ensure the correct data is modified. 
 
+For more information on the Interpreter package, please contact David Olsen (islanddove) by [creating a GitHub question](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=islanddove).
+
 ## Recommended Development Environment
 
-(To fill at a later date)
+We strongly recommend that the [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) integrated development environment is used. However, so long as the core build principles are followed from the next section, any IDE can be used.
+
+If the IntelliJ IDEA IDE is used, please be sure to make the CodeCarnage folder (i.e., the folder directly above src/ and website/) the root of your project. Then, please expand the src/main and src/test folders. Mark src/main/java as a sources root, src/main/resources as a resources root, src/test/java as a test source root, and src/test/resources as a test resources root. To set a folder as a root folder, right click the folder and navigate to "Mark Directory as."
+
+Linux operating systems are the most straightforward and require the least setup. However, Windows development is also perfectly acceptable. While Mac development has not been attempted, there should be no reason why that would not work as well.
 
 ## Building and Running the Project
 
-(To fill at a later date)
+This project is intended for Java 1.8, and therefore the [Java 1.8 SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) will be required to build and run.
 
 # Next Steps
 
