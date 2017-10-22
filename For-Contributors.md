@@ -129,16 +129,41 @@ Linux operating systems are the most straightforward and require the least setup
 
 This project is intended for Java 1.8, and therefore the [Java 1.8 SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) will be required to build and run.
 
+If you are running on Linux, you likely already have Gradle installed. If you are not running Linux or the `gradle` command fails when executed in a terminal, you will need to [install Gradle](https://gradle.org/install/).
+
+With both Gradle and the JDK installed, you can navigate to the CodeCarnage root folder (that is, the folder containing src/ and website/) and execute the following command as an all-in-one:
+
+`gradle buildJar`
+
+The above command calls many sub-commands and will clean the repository, build the source code, run all unit tests and verify their success, and build the resulting JAR file that is ran for CodeCarnage (which may be placed in build/libs/CodeCarnage-all.jar or similar).
+
+The commands below may also be helpful:
+
+* `gradle cleanIdea` - Removes all files required for IntelliJ to run and manage the project. This is perfect for acquiring a clean slate for other commands to run on.
+* `gradle idea` - Build the IntelliJ dependencies for running CodeCarnage
+* `gradle clean` - Cleans the built source code for CodeCarnage, which is also perfect for acquiring a clean slate for other commands.
+* `gradle build` - Builds the source code for CodeCarnage with the most recent changes, verifying that the code compiles.
+* `gradle test` - Runs all CodeCarnage unit tests and verifies their success.
+
+These commands can be run together. For example, Jacob frequently runs the following gradle chained command:
+
+`gradle clean cleanIdea idea build test buildJar`
+
+Note that gradle commands are not case-sensitive. If you would like to see the other custom gradle configurations for the CodeCarnage project, please see the build.gradle file in the root project directory. More information is also available [on Gradle's website](https://gradle.org/).
+
 # Next Steps
 
 Now that you're familiar with all of the CodeCarnage software, why not [take a look at our open issues](https://github.com/j3kstrum/CodeCarnage/labels/help%20wanted) and find one that suits you? We would love your help!
-
-# FAQ
-
-(To fill out at a later date)
 
 # Having Trouble?
 
 If you're having trouble, we strongly suggest first visiting [the CodeCarnage Website](http://codecarnage.ga/me/contribute).
 
-(To complete at a later date)
+If you cannot resolve your issue by looking at the website or reviewing this wiki page, then please use the links below to contact the core development team on GitHub:
+
+* [I have an issue pertaining to the game engine](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=j3kstrum)
+* [I have an issue pertaining to the GUI, but not the website](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=nmartin5)
+* [I have an issue pertaining to the scripting code and how it is handled](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=islanddove)
+* [I have an issue pertaining to the game model and the underlying data structures](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=seanbrais)
+* [I have an issue pertaining to the website](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=j3kstrum,nmartin5,islanddove,seanbrais)
+* [My problem is not reflected in the above choices, or is merely a general question](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=j3kstrum,nmartin5,islanddove,seanbrais)
