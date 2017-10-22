@@ -82,7 +82,14 @@ Now that we're more familiar with the overall structure of CodeCarnage, let's di
 
 #### The Interpreter Package
 
-(To fill at a later date)
+This package contains code that is used to transfer information from the GUI to the game model. 
+
+Check.java holds a condition, ScriptCommand.java holds a list of Checks, and the 'enumerations' folder holds a number of enumerators that specify the Commands, Conditionals, Data, and Operators for Check.java and ScriptCommand.java to use. 
+
+Check.java uses a passed-in PlayerID to determine if a condition is true, while ScriptCommand.java uses a passed-in PlayerID to modify the state of the game. The command specified in ScriptCommand.java will only execute if all elements of its Check.java List return true. 
+
+The GameGUI.java class in the GUI package creates a List of ScriptCommand.java, each with its own list of Check.java. The list of ScriptCommand.java is accessed by the game engine in engine/core/Engine.java. There, in the method 
+tick(), the engine iterates over the list of ScriptCommand.java for each player, passing in the PlayerID to ensure the correct data is modified. 
 
 ## Recommended Development Environment
 
