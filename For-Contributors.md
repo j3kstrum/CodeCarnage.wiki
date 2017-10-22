@@ -70,7 +70,18 @@ Now that we're more familiar with the overall structure of CodeCarnage, let's di
 
 #### The Utilites Package
 
-(To fill at a later date)
+This package contains all of the Game Logic / Game Models for CodeCarnage.  Inside utilities there are two packages, entities and models.  
+
+Firstly we will look at entities.  This package contains the Player.java and Empty.java classes, each derived from the Entity.java class.  Each tile of the Map holds one of these two objects, and is used to represent and coordinate logic throughout the game.  The Player entity holds various data for the player, such as Damage, Shield Strength, Health, Location etc.  The Empty entity is used to represent a empty tile on the map.
+
+Now looking at models, this contains all of the Game Logic for CodeCarnage. Three main classes allow this functionality.  
+
+EntityTile.java holds a reference to the Tiled tile, as well as a reference to the corresponding Entity(Either a player or empty entity).  Every tile on the GameMap holds an entity tile.  
+
+GameMap.java holds a representation of the Map that is rendered on screen.  Currently contains a 25 x 15 grid of EntityTiles (though this may change if another tileset/map is used).  It also provides an API for the game to move tiles around on the map, altering the game when collisions and out of bounds operations will occur when moving. 
+
+Lastly, we have Game.java.  As the name implies, this contains the meat of the game logic and commands that are used.
+When creating a new Game, you must pass in a reference to a GameMap, which will contain the initial game state and corresponding assets rendered and loaded from the Tiled library.  The game class acts as a API for the scripting module, containing method calls for each command, as well as holding data utilized in the scripts. The game class also acts as a API for the Engine, where the engine will execute game.nextTurn() to obtain a new update for the map and progress through the game.
 
 #### The GUI Package
 
