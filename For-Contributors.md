@@ -39,7 +39,7 @@ CodeCarnage is built entirely in Java. The graphics libraries use the Tiled fram
 
 ### The Code
 
-The flowchart [on the CodeCarnage website](https://www.cse.buffalo.edu/~jacobeks/codecarnage/me/codecarnage.png) gives a good idea of how CodeCarnage is structured. It serves as a wonderful reference material while working with the code base.
+The flowchart [on the CodeCarnage website](https://www.cse.buffalo.edu/~jacobeks/codecarnage/me/codecarnage.png) gives a good idea of how CodeCarnage is structured. It serves as a wonderful reference while working with the code base.
 
 ![CodeCarnage Source Code Flowchart](https://www.cse.buffalo.edu/~jacobeks/codecarnage/me/codecarnage.png)
 
@@ -49,7 +49,26 @@ Speaking of which, we strongly recommend that you visit [the CodeCarnage website
 
 ## Sample Program Flow
 
-(To fill at a later date)
+When CodeCarnage is executed, in general, the following program flow occurs:
+
+1. The main function is called in src/main/java/common/Main.
+2. A MenuGUI object is created from src/main/java/gui/menu/MenuGUI, and its `start()` method is invoked by JavaFX on the JavaFX thread.
+3. The MenuGUI prepares for input.
+4. Input is received, and the game creates a new ScriptingGUI from src/main/java/gui/scripting/ScriptingGUI.
+5. The ScriptingGUI and its src/main/java/gui/scripting/ScriptingController object receive and process user script input.
+6. The user submits their script, and error checking is performed.
+7. A new GameGUI object is created from src/main/java/gui/game/GameGUI. This creates a new Engine.
+8. The new src/main/java/engine/core/Engine is initialized. It loads the game map and its resources through Tiled and over the internet.
+9. The engine passes the loaded map to the parseEntityMap function in the game utilities and retrieves the parsed map whose data structure is appropriate for CodeCarnage.
+10. This map is passed to a new src/main/java/utilities/models/Game object, which initializes the players.
+11. The GameGUI is loaded onto the screen and calls startUIUpdateThread().
+12. startUIUpdateThread() creates a new Service - a Thread-like object that is fully compatible with JavaFX and is reusable.
+13. We start ticking. Therefore at each 250 millisecond interval, the following steps are performed until the game is over.
+14. The engine will call all game logic functions through its tick() function and will then wait until the 250 millisecond interval has elapsed. It does this by iterating over each player's commands and performing the first one according to the logic defined in the scripting area. The new game map is returned with all of the changes applied.
+14. The GameGUI will check that the game is over and display a results screen and exit if so.
+15. "Deltas" are identified. These are the squares that have changed since the last tick and that need to be redrawn.
+16. "Deltas" are applied. The GameGUI redraws these squares using the new graphical values.
+17. Return to step 14 and repeat.
 
 ## Code Details
 
