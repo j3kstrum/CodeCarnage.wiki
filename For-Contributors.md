@@ -113,7 +113,21 @@ For more information on the utilities package, please contact Sean Brais (seanbr
 
 #### The GUI Package
 
-(To fill at a later date)
+This package contains the Java FX code for the graphical interfaces and its events.  Each class also has a corresponding fxml file, which is used by Java FX SceneBuilder to make modifications to the UI. This can also be changed directly, and objects can also be accessed via the corresponding Controller class.
+
+game.GameGUI represents the window that appears during gameplay. This window is responsible for the rendering of the tiles on the screen as the gameplay goes on.
+
+menu.MenuController contains all of the event handling required by the menu.
+
+menu.MenuGUI represents the user menu window and its instantiation.
+
+scripting.Behavior, scripting.BehaviorList, scripting.ChoiceButton, and scripting.ScriptButton are all abstractions of existing Java FX elements. These are used for event handling and styling purposes.
+
+scripting.MouseEvents contains the MouseEvent handlers for events that are triggered in scripting.ScriptingController.  These mouse events are used during script creation.
+
+scripting.ScriptingController is used to assign all of the event handlers to the Java FX elements used by scripting.ScriptingGUI.
+
+scripting.ScriptingGUI represents the script creation window. This window contains all of the FXML elements created by the user during script creation. Some of these controls have events that are managed by scripting.ScriptingController.  Some of these events have been moved to scripting.MouseEvents for organization.
 
 For more information on the GUI package, please contact Nick Martin (nmartin5) by [creating a GitHub question](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=nmartin5).
 
