@@ -119,7 +119,7 @@ For more information on the GUI package, please contact Nick Martin (nmartin5) b
 
 #### The Engine Package
 
-(To fill at a later date)
+The Engine package holds the game engine, which is responsible for high-level processing of the game's components. It is also responsible for turn timing (ticking) and for orchestrating any network-based interactions.
 
 For more information on the Engine package, please contact Jacob Ekstrum (j3kstrum) by [creating a GitHub question](https://github.com/j3kstrum/CodeCarnage/issues/new?labels=question&assignees=j3kstrum).
 
